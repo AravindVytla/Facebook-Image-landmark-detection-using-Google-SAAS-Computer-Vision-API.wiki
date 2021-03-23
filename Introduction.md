@@ -27,12 +27,12 @@ Goal- In this application user can retrieve photos from Facebook. The retrieved 
 
 Facebook Login-
 
-![login](https://user-images.githubusercontent.com/41795172/112119143-54359200-8b7a-11eb-99c8-ee3109aa15a9.png)
+![login](https://user-images.githubusercontent.com/41795172/112119695-d756e800-8b7a-11eb-879a-8e9793bb00f1.png)
 
 Retrieving User Photos-
 
-![retrieve](https://user-images.githubusercontent.com/41795172/112119139-539cfb80-8b7a-11eb-9373-d656fa51bc0d.png)
+![retrieve](https://user-images.githubusercontent.com/41795172/112119692-d756e800-8b7a-11eb-9f80-e9a1ab2c6371.png)
 
 Output-
 
-![output](https://user-images.githubusercontent.com/41795172/112119145-54359200-8b7a-11eb-85b6-3304f9392cd2.png)
+![output](https://user-images.githubusercontent.com/41795172/112119690-d6be5180-8b7a-11eb-8026-ea60d61d2364.png)
