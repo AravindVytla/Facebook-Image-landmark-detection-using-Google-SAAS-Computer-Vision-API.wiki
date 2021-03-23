@@ -29,7 +29,7 @@ Facebook Login-
 
 ![login](https://user-images.githubusercontent.com/41795172/112119143-54359200-8b7a-11eb-99c8-ee3109aa15a9.png)
 
-Retrieving Photos-
+Retrieving User Photos-
 
 ![retrieve](https://user-images.githubusercontent.com/41795172/112119139-539cfb80-8b7a-11eb-9373-d656fa51bc0d.png)
 
