@@ -12,4 +12,9 @@ In the Application we Use Google cloud Database and the images from Facebook or 
 4. Result page displays the image along with the Landmark present in the image.
 ### UI Mockup
 1. upload photos from a computer or Facebook.
+
+![first screen](https://user-images.githubusercontent.com/41795172/113999050-839cfd80-980e-11eb-887d-e86c46c6bae0.jpg)
+
 2. Displays the image with the name of the landmark.
+
+![Second creen](https://user-images.githubusercontent.com/41795172/113999045-83046700-980e-11eb-8cee-610297147680.jpg)
