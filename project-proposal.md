@@ -2,8 +2,6 @@
 ## Why This application??
 It's a fun app Many times we are curious about what atmosphere suits best with the existing picture, with this Application we can suggest the atmospheric picture with respect to the user uploaded photos or photos from Facebook. The uploaded photo is stored in google cloud storage and then by using the Cloud Vision API we can Detect image properties.
 
-In the Application, we Use Google cloud Database and the images from Facebook or uploaded using Google SaaS Computer Vision API
-
 
 ### Workflow:
 1. User can upload photos from Facebook or from computer
